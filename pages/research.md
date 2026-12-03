@@ -7,7 +7,7 @@ title: Work
 |                                                                                                                                                                                                            |           |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------: |
 | Superlative Concepts<br>with Dylan Bumford                                                                                                                                                                 |  In prep. |
-| A Logic for Summative Existentials<br>*Proceedings of the 25th Amsterdam Colloquium*                                                                                                                       | To appear |
+| [A Logic for Summative Existentials](files/summatives-2026.pdf)<br>*Proceedings of the 25th Amsterdam Colloquium*                                                                                                                       | To appear |
 | A Dynamic Theory of Fake φ-Features<br>*Proceedings of NELS 57*                                                                                                                                            | To appear |
 | [The Computational Complexity of Quantifier Raising](files/qr-complexity-2025.pdf)<br>*Proceedings of MoL 18*<br>(This is an update of the [proceedings paper](https://aclanthology.org/2025.mol-1.12/).) |      2025 |
 
