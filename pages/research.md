@@ -13,12 +13,12 @@ title: Work
 
 # Presentations
 
-|                                                                                                  |      |
-| ------------------------------------------------------------------------------------------------ | ---: |
-| A Logic for Summative Readings<br>Poster at the 25th Amsterdam Colloquium                        | 2026 |
-| [How Hard is Taking Scope?](files/scope-is-hard-2026.pdf)<br>Invited talk at New York University | 2026 |
-| [A Dynamic Theory of Fake φ-Features](files/fake-phi-poster-2026.pdf)<br>Poster at NELS 57       | 2026 |
-| The Computational Complexity of Quantifier Raising<br>Talk at MoL 18                             | 2025 |
+|                                                                                                               |      |
+| ------------------------------------------------------------------------------------------------------------- | ---: |
+| [A Logic for Summative Readings](files/summatives-poster-2026.pdf)<br>Poster at the 25th Amsterdam Colloquium | 2026 |
+| [How Hard is Taking Scope?](files/scope-is-hard-2026.pdf)<br>Invited talk at New York University              | 2026 |
+| [A Dynamic Theory of Fake φ-Features](files/fake-phi-poster-2026.pdf)<br>Poster at NELS 57                    | 2026 |
+| The Computational Complexity of Quantifier Raising<br>Talk at MoL 18                                          | 2025 |
 
 # Manuscripts
 |                                                                                 |      |
